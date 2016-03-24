@@ -20,3 +20,5 @@ It will not include support for the following (these will come with a later mile
 The milestone will also include setting up an externally accessible reference server that will be set up to serve out the 1000 Genome data set. This server will be running in an Azure VM (hopefully a container) and will access the data via cloud data access methods.
 
 **Due Date : 2016, April 25**
+
+Next milestone will transition over to using protocol buffers. More on that as we get closer.

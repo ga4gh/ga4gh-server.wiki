@@ -4,3 +4,4 @@ Here is a list of the long-running topic branches in the ga4gh/server repository
 * protobuf - @jeromekelleher
 * rna - @saupchurch
 * graph - @macieksmuga 
+* sql_repo - @jeromekelleher

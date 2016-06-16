@@ -1,7 +1,7 @@
 # Status updates on project
 We have an ongoing series of [meetings](https://github.com/ga4gh/server/wiki/Development-Conferences).
 
-We have created a number of sample programs using the GA4GH API.
+We have created a number of [sample programs](https://github.com/ga4gh/server/wiki/Sample-Programs-using-GA4GH-APIs) using the GA4GH API.
   
 Please insert regular status updates below this line such that the latest status is at the top. Always include the date!
 

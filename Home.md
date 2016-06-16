@@ -1,5 +1,5 @@
 # Status updates on project
-We have an ongoing series of [meetings](https://github.com/ga4gh/server/wiki/Development-Conferences) *needs updating*.
+We have an ongoing series of [meetings](https://github.com/ga4gh/server/wiki/Development-Conferences) **needs updating**.
 
 We have created a number of [sample programs](https://github.com/ga4gh/server/wiki/Sample-Programs-using-GA4GH-APIs) using the GA4GH API.
   

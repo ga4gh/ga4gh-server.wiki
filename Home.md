@@ -5,6 +5,14 @@ We have created a number of [sample programs](https://github.com/ga4gh/server/wi
   
 Please insert regular status updates below this line such that the latest status is at the top. Always include the date!
 
+## 2016, July 20 : Metadata functionality added
+The reference server now supports Metadata functionality. 
+* added 'info' field to dataset
+* added 'name' and 'gene_symbol' to feature and featureSearch 
+
+## 2016, June 23 : Changes to date
+The reference server now uses Protocol Buffers rather than Avro. Client applications will need to be rebuilt to the new schemas and use the protobuf json serialization libraries to be compatible with this version of the server.
+
 ## 2016, May 10 : Functionality complete to date
 The implementation team has completed the "Genomic Anlysis" milestone. There is now a GA4GH reference server running in a Microsoft Azure VM that serves up the 1000 Genomes data set. The server can be accessed at [1kgemomes.ga4gh.org](http://1kgenomes.ga4gh.org). We have added some extra links on the landing page as well:
 * Swagger interactive API documentation 
